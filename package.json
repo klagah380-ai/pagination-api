@@ -1,0 +1,14 @@
+{
+  "name": "pagination",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.4",
+    "express": "^4.22.1",
+    "mongoose": "^7.8.9"
+  }
+}
